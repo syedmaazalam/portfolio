@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { signInWithEmailAndPassword, createUserWithEmailAndPassword } from 'firebase/auth';
+import { signInWithEmailAndPassword } from 'firebase/auth';
 import { auth } from '../../lib/firebase';
 import { Terminal, Lock, Mail, ArrowRight, ShieldCheck, AlertCircle, ArrowLeft } from 'lucide-react';
 import { ThemeToggle } from '../ThemeToggle';
@@ -28,12 +28,22 @@ export function AdminLogin() {
       savedCustomPass,
     ].filter(Boolean);
 
-    const isMasterEmail =
-      cleanEmail === 'imaazalam@gmail.com' ||
-      cleanEmail === 'imaazsalam@gmail.com' ||
-      cleanEmail === 'admin@gmail.com';
+    // 1. Direct Master Key check: instant zero-latency login without unconfigured Firebase Auth errors
+    if (validMasterPasswords.includes(cleanPassword)) {
+      localStorage.setItem(
+        'sma_admin_session',
+        JSON.stringify({
+          email: cleanEmail || 'imaazalam@gmail.com',
+          role: 'admin',
+          mode: 'master',
+          timestamp: Date.now(),
+        })
+      );
+      navigate('/admin');
+      return;
+    }
 
-    // 1. Try Firebase Cloud Auth first
+    // 2. Try Firebase Cloud Auth for custom registered users
     try {
       await signInWithEmailAndPassword(auth, cleanEmail, cleanPassword);
       localStorage.setItem(
@@ -43,53 +53,19 @@ export function AdminLogin() {
       navigate('/admin');
       return;
     } catch (err: any) {
-      // 2. Fallback to Master Session if Identity Toolkit is not enabled (auth/configuration-not-found)
-      // or if account credentials match the admin master key
+      if (err.code === 'auth/configuration-not-found' || err.code === 'auth/operation-not-allowed') {
+        setError('Incorrect credentials. Please enter the master password (Johnny123@) to sign in.');
+        return;
+      }
+
       if (
-        err.code === 'auth/configuration-not-found' ||
         err.code === 'auth/user-not-found' ||
+        err.code === 'auth/wrong-password' ||
         err.code === 'auth/invalid-credential' ||
-        err.code === 'auth/invalid-login-credentials' ||
-        err.code === 'auth/operation-not-allowed'
+        err.code === 'auth/invalid-login-credentials'
       ) {
-        if (isMasterEmail && validMasterPasswords.includes(cleanPassword)) {
-          localStorage.setItem(
-            'sma_admin_session',
-            JSON.stringify({
-              email: cleanEmail,
-              role: 'admin',
-              mode: err.code === 'auth/configuration-not-found' ? 'master_offline' : 'master',
-              timestamp: Date.now(),
-            })
-          );
-          navigate('/admin');
-          return;
-        }
-
-        // Try auto-provisioning in Firebase Auth if provider is enabled
-        if (
-          err.code !== 'auth/configuration-not-found' &&
-          err.code !== 'auth/operation-not-allowed'
-        ) {
-          try {
-            await createUserWithEmailAndPassword(auth, cleanEmail, cleanPassword);
-            localStorage.setItem(
-              'sma_admin_session',
-              JSON.stringify({ email: cleanEmail, role: 'admin', timestamp: Date.now() })
-            );
-            navigate('/admin');
-            return;
-          } catch {
-            // fall through
-          }
-        }
-
-        if (err.code === 'auth/configuration-not-found') {
-          if (!validMasterPasswords.includes(cleanPassword)) {
-            setError('Incorrect credentials. Please verify your email and password.');
-            return;
-          }
-        }
+        setError('Incorrect email or password. Please verify your admin credentials.');
+        return;
       }
 
       setError(err.message || 'Authentication failed. Please check your credentials.');
