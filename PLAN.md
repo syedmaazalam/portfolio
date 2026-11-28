@@ -1,5 +1,5 @@
 # Portfolio Website Development Plan
-# Syed Maaz Alam — syedmaaz-portfolio.web.app
+# Syed Maaz Alam — syedmaazalam.firebaseapp.com
 
 ---
 
@@ -75,7 +75,7 @@
 
 - [x] **Chunk 12: Production Build & Firebase Hosting Deployment**
   - Deploy to Firebase Hosting `syedmaaz-portfolio`
-  - Live: `https://syedmaaz-portfolio.web.app` ✓
+  - Live: `https://syedmaazalam.firebaseapp.com` ✓
 
 - [x] **Chunk 13: Theme Switching (Light/Dark)**
   - Tailwind v4 `@custom-variant dark` class-based dark mode across all components
@@ -90,7 +90,7 @@
 
 - [x] **Chunk 16: Fix "Missing or insufficient permissions" across Admin CRUD**
   - Dual-tier resilient persistence for About, Projects, Services, Settings
-  - Verified: 0 permission errors on `https://syedmaaz-portfolio.web.app/admin/about` ✓
+  - Verified: 0 permission errors on `https://syedmaazalam.firebaseapp.com/admin/about` ✓
 
 - [x] **Chunk 16b: Auth Error Fix & GitHub Push**
   - Removed `admin123` from master password list
@@ -112,7 +112,7 @@ Email:        imaazaalam@gmail.com
 Role:         Web Developer | Full-Stack Developer
 Location:     Lahore, Punjab, Pakistan
 Education:    Computer Science student, UET Lahore
-Website:      https://syedmaaz-portfolio.web.app  (until custom domain)
+Website:      https://syedmaazalam.firebaseapp.com  (until custom domain)
 Target domain: syedmaazalam.com or maazalam.dev
 
 Canonical NAP (use identically everywhere):
@@ -120,7 +120,7 @@ Canonical NAP (use identically everywhere):
   Address: Lahore, Punjab, Pakistan
   Phone:   [Add WhatsApp number here]
   Email:   imaazaalam@gmail.com
-  Web:     https://syedmaaz-portfolio.web.app
+  Web:     https://syedmaazalam.firebaseapp.com
 
 Primary Keywords:
   "Syed Maaz Alam"
@@ -139,11 +139,11 @@ Primary Keywords:
 > These are technical prerequisites. Without them, all content and schema work is invisible to Google.
 
 - [x] **Chunk 17: Google Search Console Setup & Baseline Lighthouse Audit (Pre-work — Day 1)**
-  - Baseline Lighthouse audit completed (`https://syedmaaz-portfolio.web.app`):
+  - Baseline Lighthouse audit completed (`https://syedmaazalam.firebaseapp.com`):
     - **Mobile:** Performance `38`, Accessibility `94`, Best Practices `100`, SEO `92` (LCP `6.2s`, TBT `1,700ms`, FCP `3.5s`, CLS `0`)
     - **Desktop:** Performance `58`, Accessibility `94`, Best Practices `100`, SEO `92` (LCP `2.0s`, TBT `670ms`, FCP `0.2s`, CLS `0`)
   - Identified critical blockers: empty `<div id="root"></div>` (no SSR/SSG), monolithic 1.2 MB JS bundle, invalid `robots.txt` (SPA catch-all), `color-contrast` on `#60A5FA` light-mode labels, and skipped `<h4>` heading order
-  - Manual GSC setup instructions prepared for property `https://syedmaaz-portfolio.web.app` (included in `seo-checklist.md`)
+  - Manual GSC setup instructions prepared for property `https://syedmaazalam.firebaseapp.com` (included in `seo-checklist.md`)
 
 - [x] **Chunk 18: Static Pre-Rendering / SSG (Critical — Google sees empty HTML otherwise)**
   - Created `src/entry-server.tsx` (`StaticRouter` + `renderToString` + `SEOCollectorContext`) and `scripts/prerender.mjs`
@@ -212,7 +212,7 @@ Primary Keywords:
 
 - [x] **Chunk 34: Final Production Build, GitHub Push & Deliverables**
   - Created `seo-checklist.md` with before/after Lighthouse scores and Phase 7 manual off-site playbook
-  - Deployed live to `https://syedmaaz-portfolio.web.app` and pushed to `https://github.com/syedmaazalam/portfolio` ✓
+  - Deployed live to `https://syedmaazalam.firebaseapp.com` and pushed to `https://github.com/syedmaazalam/portfolio` ✓
 
 ---
 
@@ -258,7 +258,7 @@ The final `seo-checklist.md` file will document:
 ### Manual Steps (Phase 7 — You Do These)
 
 #### Week 1 — Verification & Local SEO
-1. **Google Search Console** — go to [search.google.com/search-console](https://search.google.com/search-console), add `https://syedmaaz-portfolio.web.app`, verify via DNS TXT or HTML file, submit `sitemap.xml`, request indexing for `/`, `/about`, `/services`, `/projects`, `/contact`
+1. **Google Search Console** — go to [search.google.com/search-console](https://search.google.com/search-console), add `https://syedmaazalam.firebaseapp.com`, verify via DNS TXT or HTML file, submit `sitemap.xml`, request indexing for `/`, `/about`, `/services`, `/projects`, `/contact`
 2. **Google Business Profile** — go to [business.google.com](https://business.google.com), create a Service-Area Business (not storefront), category: "Web Designer", area: Lahore, Punjab, Pakistan. Use exact NAP. Add portfolio website link. Upload 5+ photos.
 3. **Bing Webmaster Tools** — go to [bing.com/webmasters](https://bing.com/webmasters), import from Google Search Console, submit sitemap
 
@@ -279,7 +279,7 @@ The final `seo-checklist.md` file will document:
 #### Week 3 — Backlink Building
 - [ ] **GitHub README** — update `syedmaazalam/portfolio` README with badges and "Built by Syed Maaz Alam" + live site link
 - [ ] **GitHub profile README** — create `syedmaazalam/syedmaazalam` repo, add pinned profile README with bio and portfolio link
-- [ ] **Client sites** — add "Website designed & developed by [Syed Maaz Alam](https://syedmaaz-portfolio.web.app)" to footer of sites you've built for clients
+- [ ] **Client sites** — add "Website designed & developed by [Syed Maaz Alam](https://syedmaazalam.firebaseapp.com)" to footer of sites you've built for clients
 - [ ] **UET Lahore** — if the university has a student directory or project gallery, add your profile/project there
 - [ ] **Local directories** — submit to PakWheels Business, Rozee.pk profile, LinkedIn jobs (shows up in Google)
 - [ ] **Answer questions on Stack Overflow / Reddit** — answer web dev questions and link to relevant blog posts (not spam, only when genuinely helpful)
@@ -288,7 +288,7 @@ The final `seo-checklist.md` file will document:
 - [ ] Purchase `syedmaazalam.com` from Namecheap/Cloudflare Registrar (~$12/year)
   - Alternative: `maazalam.dev` (developer-specific TLD, strong signal)
 - [ ] Add custom domain to Firebase Hosting (Settings → Custom Domain → verify DNS)
-- [ ] Set up 301 redirects: `syedmaaz-portfolio.web.app` → `syedmaazalam.com` (Firebase can do this)
+- [ ] Set up 301 redirects: `syedmaazalam.firebaseapp.com` → `syedmaazalam.com` (Firebase can do this)
 - [ ] Update all social profiles to new domain
 - [ ] Update sitemap, canonical tags, and schema `url` fields to new domain
 - [ ] Submit new URL to Google Search Console as a separate property

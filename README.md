@@ -1,6 +1,6 @@
 # Syed Maaz Alam — Modern Engineer Portfolio & Admin Portal
 
-[![Live Demo](https://img.shields.io/badge/Live_Site-syedmaaz--portfolio.web.app-2563EB?style=for-the-badge&logo=firebase&logoColor=white)](https://syedmaaz-portfolio.web.app)
+[![Live Demo](https://img.shields.io/badge/Live_Site-syedmaaz--portfolio.web.app-2563EB?style=for-the-badge&logo=firebase&logoColor=white)](https://syedmaazalam.firebaseapp.com)
 [![React 19](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -113,7 +113,7 @@ developer-portfolio/
 ## 👤 Author
 
 **Syed Maaz Alam**
-- 🌐 Portfolio: [syedmaaz-portfolio.web.app](https://syedmaaz-portfolio.web.app)
+- 🌐 Portfolio: [syedmaazalam.firebaseapp.com](https://syedmaazalam.firebaseapp.com)
 - 💼 LinkedIn: [syed-maaz-alam](https://www.linkedin.com/in/syed-maaz-alam-3aa0173a3)
 - 🐙 GitHub: [@syedmaazalam](https://github.com/syedmaazalam)
 - 📧 Email: `imaazaalam@gmail.com`

@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "syedmaaz-portfolio",
+    "site": "syedmaazalam",
     "public": "dist",
     "cleanUrls": true,
     "trailingSlash": false,

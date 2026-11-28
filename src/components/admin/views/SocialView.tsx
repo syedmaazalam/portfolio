@@ -43,7 +43,7 @@ const DEFAULT_LINKS: SocialLink[] = [
   {
     id: 'link-3',
     platform: 'Portfolio Website',
-    url: 'https://syedmaaz-portfolio.web.app',
+    url: 'https://syedmaazalam.firebaseapp.com',
     icon: 'globe',
     order: 2,
     published: true,

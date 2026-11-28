@@ -72,7 +72,7 @@ async function main() {
     <text x="460" y="345" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" fill="#DBEAFE">Real Estate Websites · Offline-First POS · Mobile APKs</text>
     <text x="460" y="388" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" fill="#93C5FD">CS Student at UET Lahore · React, TypeScript &amp; Firebase</text>
     <rect x="460" y="455" width="380" height="4" rx="2" fill="#2563EB"/>
-    <text x="460" y="520" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">https://syedmaaz-portfolio.web.app</text>
+    <text x="460" y="520" font-family="monospace" font-size="22" font-weight="700" fill="#FFFFFF">https://syedmaazalam.firebaseapp.com</text>
   </svg>`;
 
   const composites = [];

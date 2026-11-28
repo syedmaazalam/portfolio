@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /admin/*
 
-Sitemap: https://syedmaaz-portfolio.web.app/sitemap.xml
+Sitemap: https://syedmaazalam.firebaseapp.com/sitemap.xml

@@ -1,6 +1,6 @@
 # Complete SEO Implementation Checklist & Playbook — Syed Maaz Alam
 
-**Live Portfolio:** https://syedmaaz-portfolio.web.app  
+**Live Portfolio:** https://syedmaazalam.firebaseapp.com  
 **GitHub Repository:** https://github.com/syedmaazalam/portfolio  
 **Canonical Identity (NAP):**
 - **Full Name:** Syed Maaz Alam *(also: Maaz Alam)*
@@ -13,7 +13,7 @@
 
 ## 1. Before vs. After Lighthouse Scores
 
-> Measured against `https://syedmaaz-portfolio.web.app` using Lighthouse CLI `13.6.0`.
+> Measured against `https://syedmaazalam.firebaseapp.com` using Lighthouse CLI `13.6.0`.
 
 | Metric / Category | Mobile Before | Mobile After | Desktop Before | Desktop After |
 |---|---:|---:|---:|---:|
@@ -34,7 +34,7 @@
 ### Tier 1 — Blocking & Technical Foundation
 - [x] **Static Site Generation (SSG / Pre-rendering):** Build pipeline (`src/entry-server.tsx` + `scripts/prerender.mjs`) pre-renders all 16 public routes into static HTML inside `dist/` so Googlebot reads full headings, copy, links, and JSON-LD without executing JavaScript.
 - [x] **Clean URL Routing Migration:** Migrated from single-page `#hash` anchors to real indexable routes: `/`, `/about`, `/services`, `/projects`, `/projects/:slug`, `/blog`, `/blog/:slug`, `/contact`.
-- [x] **`robots.txt`:** Created `public/robots.txt` allowing public routes, blocking `/admin/` and `/admin/*`, and linking `https://syedmaaz-portfolio.web.app/sitemap.xml`.
+- [x] **`robots.txt`:** Created `public/robots.txt` allowing public routes, blocking `/admin/` and `/admin/*`, and linking `https://syedmaazalam.firebaseapp.com/sitemap.xml`.
 - [x] **`sitemap.xml`:** Automated `scripts/generate-sitemap.mjs` generates `public/sitemap.xml` with all 15 indexable URLs, `lastmod`, `changefreq`, and `priority`.
 - [x] **Custom 404 Page & HTTP Status:** Configured `firebase.json` (`cleanUrls: true`, `/admin/**` rewrite only) and `src/pages/NotFoundPage.tsx` (`dist/404.html`) returning true HTTP `404` for unknown paths and `noindex, nofollow`.
 
@@ -81,40 +81,40 @@
   - Open `src/lib/seoConfig.ts`, replace `923000000000` with your real WhatsApp number (`923...`), then run `npm run build` and `npx --yes firebase-tools deploy --only hosting:syedmaaz-portfolio`.
 - [ ] **2. Google Search Console (GSC):**
   1. Visit [search.google.com/search-console](https://search.google.com/search-console) and sign in with `imaazaalam@gmail.com`.
-  2. Click **Add Property** → **URL prefix** → enter `https://syedmaaz-portfolio.web.app`.
+  2. Click **Add Property** → **URL prefix** → enter `https://syedmaazalam.firebaseapp.com`.
   3. Verify ownership (HTML file upload into `public/` or Google Analytics/Tag Manager, or Firebase Hosting verification).
-  4. Go to **Sitemaps** in the left sidebar → submit `https://syedmaaz-portfolio.web.app/sitemap.xml`.
+  4. Go to **Sitemaps** in the left sidebar → submit `https://syedmaazalam.firebaseapp.com/sitemap.xml`.
   5. Use **URL Inspection** at the top to click **Request Indexing** for `/`, `/about`, `/services`, `/projects`, `/blog`, `/contact`.
 - [ ] **3. Google Business Profile (Lahore Service-Area Business):**
   1. Visit [business.google.com](https://business.google.com).
   2. Create business: **Syed Maaz Alam — Web Developer**.
   3. Choose **Service-area business** (do not show home street address; select **Lahore, Punjab, Pakistan** as service area).
   4. Primary category: **Website Designer**; Secondary categories: **Software Company**, **Internet Marketing Service**.
-  5. Website URL: `https://syedmaaz-portfolio.web.app`. Upload your portrait & 4 project screenshots.
+  5. Website URL: `https://syedmaazalam.firebaseapp.com`. Upload your portrait & 4 project screenshots.
 - [ ] **4. Bing Webmaster Tools:**
   - Go to [bing.com/webmasters](https://www.bing.com/webmasters), sign in, and click **Import from Google Search Console** (takes 60 seconds and feeds DuckDuckGo/Yahoo/Copilot search too).
 - [ ] **5. Validate Live Rich Results:**
-  - Test `https://syedmaaz-portfolio.web.app` and `https://syedmaaz-portfolio.web.app/services` in [Google Rich Results Test](https://search.google.com/test/rich-results) to confirm `Person`, `WebSite`, `ProfessionalService`, and `FAQPage` validate with zero errors.
+  - Test `https://syedmaazalam.firebaseapp.com` and `https://syedmaazalam.firebaseapp.com/services` in [Google Rich Results Test](https://search.google.com/test/rich-results) to confirm `Person`, `WebSite`, `ProfessionalService`, and `FAQPage` validate with zero errors.
 
 ### Week 2 — Exact Bio & NAP Consistency Across 12 Profiles
 Use this exact copy everywhere so Google Entity Graph merges all profiles into one Knowledge Panel for **Syed Maaz Alam**:
 
-> **Standard Bio:** *"Syed Maaz Alam (Maaz Alam) is a Full-Stack Web Developer and Computer Science student at UET Lahore, Pakistan, specializing in real estate websites, offline-first POS systems, and React/Firebase applications. Visit https://syedmaaz-portfolio.web.app"*
+> **Standard Bio:** *"Syed Maaz Alam (Maaz Alam) is a Full-Stack Web Developer and Computer Science student at UET Lahore, Pakistan, specializing in real estate websites, offline-first POS systems, and React/Firebase applications. Visit https://syedmaazalam.firebaseapp.com"*
 
 - [ ] **LinkedIn:** Headline `Full-Stack Web Developer | React, TypeScript & Firebase | Real Estate & POS Systems | UET Lahore`, add website link, paste Standard Bio.
 - [ ] **GitHub (`github.com/syedmaazalam`):** Create special profile repo `syedmaazalam/syedmaazalam` with a `README.md` containing your bio, tech stack badges, and portfolio link; set Website URL in profile settings.
 - [ ] **GitLab (`gitlab.com/syedmaazalam`):** Match name, bio, photo, and portfolio URL.
-- [ ] **Instagram:** Name `Syed Maaz Alam | Web Developer`, Bio + `https://syedmaaz-portfolio.web.app` link in bio.
+- [ ] **Instagram:** Name `Syed Maaz Alam | Web Developer`, Bio + `https://syedmaazalam.firebaseapp.com` link in bio.
 - [ ] **X (Twitter):** Match display name, bio, location (`Lahore, Pakistan`), and website link.
-- [ ] **Dev.to & Medium:** Create profiles with identical photo & bio; cross-post your 5 blog articles and set the **Canonical URL** field in Dev.to/Medium settings to `https://syedmaaz-portfolio.web.app/blog/<slug>`.
+- [ ] **Dev.to & Medium:** Create profiles with identical photo & bio; cross-post your 5 blog articles and set the **Canonical URL** field in Dev.to/Medium settings to `https://syedmaazalam.firebaseapp.com/blog/<slug>`.
 - [ ] **Upwork & Fiverr:** Title `Full-Stack Web Developer & Real Estate Website Specialist | Lahore, Pakistan`.
 - [ ] **Behance & Dribbble:** Upload screenshots of SmartPOS, SmartCricket, and Real Estate Portal linking back to `/projects/...`.
 - [ ] **Stack Overflow:** Set display name to `Syed Maaz Alam`, location `Lahore, Pakistan`, and website link.
 
 ### Week 3 — Backlink Building
-- [ ] **Client Footer Credits:** Add `"Website by Syed Maaz Alam"` linking to `https://syedmaaz-portfolio.web.app` in the footer of client sites you build (e.g., SmartCricket, real estate client sites).
+- [ ] **Client Footer Credits:** Add `"Website by Syed Maaz Alam"` linking to `https://syedmaazalam.firebaseapp.com` in the footer of client sites you build (e.g., SmartCricket, real estate client sites).
 - [ ] **UET Lahore Showcase / Clubs:** Add your profile/portfolio link to any UET Lahore CS department society page, hackathon showcase, or student directory.
-- [ ] **GitHub Open Source:** Ensure every public repo (`portfolio`, `smartcricket`, etc.) includes `https://syedmaaz-portfolio.web.app` in the repository **About** sidebar URL and `README.md`.
+- [ ] **GitHub Open Source:** Ensure every public repo (`portfolio`, `smartcricket`, etc.) includes `https://syedmaazalam.firebaseapp.com` in the repository **About** sidebar URL and `README.md`.
 
 ### Week 4 — Custom Domain Upgrade (Biggest Long-Term #1 Signal)
 - [ ] Purchase **`syedmaazalam.com`** (first choice) or **`maazalam.dev`** from Cloudflare Registrar or Namecheap.

@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://syedmaaz-portfolio.web.app';
+export const SITE_URL = 'https://syedmaazalam.firebaseapp.com';
 
 export const IDENTITY = {
   fullName: 'Syed Maaz Alam',

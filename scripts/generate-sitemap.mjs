@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
-const SITE_URL = 'https://syedmaaz-portfolio.web.app';
+const SITE_URL = 'https://syedmaazalam.firebaseapp.com';
 const TODAY = new Date().toISOString().split('T')[0];
 
 // Extract slugs directly from data files so sitemap stays 100% synced

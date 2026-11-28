@@ -11,7 +11,7 @@ export function SettingsView() {
 
   const [linkedin, setLinkedin] = useState('https://www.linkedin.com/in/syed-maaz-alam');
   const [github, setGithub] = useState('https://github.com/syedmaazalam');
-  const [siteUrl, setSiteUrl] = useState('https://syedmaaz-portfolio.web.app');
+  const [siteUrl, setSiteUrl] = useState('https://syedmaazalam.firebaseapp.com');
   const [settingsLoading, setSettingsLoading] = useState(false);
 
   const [toast, setToast] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
