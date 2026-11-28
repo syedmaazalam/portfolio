@@ -116,4 +116,4 @@ developer-portfolio/
 - 🌐 Portfolio: [syedmaaz-portfolio.web.app](https://syedmaaz-portfolio.web.app)
 - 💼 LinkedIn: [syed-maaz-alam](https://www.linkedin.com/in/syed-maaz-alam-3aa0173a3)
 - 🐙 GitHub: [@syedmaazalam](https://github.com/syedmaazalam)
-- 📧 Email: `imaazsalam@gmail.com`
+- 📧 Email: `imaazaalam@gmail.com`

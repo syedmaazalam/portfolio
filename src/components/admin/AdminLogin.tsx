@@ -33,7 +33,7 @@ export function AdminLogin() {
       localStorage.setItem(
         'sma_admin_session',
         JSON.stringify({
-          email: cleanEmail || 'imaazalam@gmail.com',
+          email: cleanEmail || 'imaazaalam@gmail.com',
           role: 'admin',
           mode: 'master',
           timestamp: Date.now(),

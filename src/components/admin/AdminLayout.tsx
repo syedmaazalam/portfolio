@@ -66,14 +66,14 @@ export function AdminLayout() {
 
     const unsubscribe = onAuthStateChanged(auth, (user) => {
       if (user) {
-        setUserEmail(user.email || 'imaazalam@gmail.com');
+        setUserEmail(user.email || 'imaazaalam@gmail.com');
         setAuthChecked(true);
       } else {
         const checkAgain = localStorage.getItem('sma_admin_session');
         if (checkAgain) {
           try {
             const parsed = JSON.parse(checkAgain);
-            setUserEmail(parsed.email || 'imaazalam@gmail.com');
+            setUserEmail(parsed.email || 'imaazaalam@gmail.com');
             setAuthChecked(true);
             return;
           } catch {
