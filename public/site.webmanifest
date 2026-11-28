@@ -1,0 +1,27 @@
+{
+  "name": "Syed Maaz Alam — Web Developer",
+  "short_name": "Maaz Alam",
+  "description": "Portfolio of Syed Maaz Alam, Full-Stack Web Developer in Lahore, Pakistan specializing in real estate websites, offline-first POS systems, and React/Firebase applications.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F0F7FF",
+  "theme_color": "#0B1F3B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

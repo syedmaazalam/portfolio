@@ -145,13 +145,13 @@ export function About() {
             <div className="absolute top-0 right-0 w-48 h-48 bg-gradient-to-bl from-[#DBEAFE]/80 dark:from-[#2563EB]/20 to-transparent rounded-bl-full pointer-events-none" />
 
             <h3 className="text-xl sm:text-2xl font-bold text-[#0B1F3B] dark:text-[#F0F7FF] mb-4">
-              Hello! I&apos;m Syed Maaz Alam.
+              Hello! I&apos;m Syed Maaz Alam (Maaz Alam).
             </h3>
             <p className="text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 text-sm sm:text-base leading-relaxed mb-4">
-              I develop robust enterprise applications spanning desktop, web, and mobile. My core focus is on offline-first architectures—enabling businesses like retail shops, pharmacies, and industrial brick depots to execute high-volume sales, generate thermal receipts, and reconcile inventories without requiring an active internet connection.
+              I am a <strong>full-stack web developer based in Lahore, Pakistan</strong> and a Computer Science student at the <strong>University of Engineering and Technology (UET) Lahore</strong>. I specialize in building fast, SEO-ready websites, custom <strong>real estate websites in Pakistan</strong>, and offline-first Point of Sale (POS) software.
             </p>
             <p className="text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 text-sm sm:text-base leading-relaxed mb-6">
-              Beyond commercial enterprise software, I build mobile applications with Capacitor &amp; Flutter (such as the SmartCricket live scoring app and ExpenseMaster), private desktop utilities like the Lumina PDF workbench, and browser extensions with local AI engine integration.
+              Beyond web platforms in React 19, TypeScript, Next.js, and Firebase, I engineer Android mobile applications with Capacitor &amp; Flutter (such as SmartCricket Live and SmartPOS) and industrial ERPs like BrickPOS. Every project is built for sub-second speed, high Google Core Web Vitals, and zero downtime.
             </p>
 
             {/* Core Values checklist */}
@@ -194,11 +194,31 @@ export function About() {
             {/* Real Portrait Photo Card - High Prominence */}
             <div className="relative rounded-3xl overflow-hidden p-3 bg-gradient-to-tr from-[#2563EB]/40 via-[#60A5FA]/20 to-white dark:to-[#0B1F3B] shadow-2xl shadow-[#2563EB]/20 border border-[#60A5FA]/40 group hover:shadow-[#2563EB]/30 transition-all duration-500">
               <div className="relative h-96 sm:h-[450px] w-full rounded-2xl overflow-hidden bg-[#0B1F3B] shadow-inner">
-                <img
-                  src={aboutData.imageUrl}
-                  alt="Syed Maaz Alam"
-                  className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                />
+                {aboutData.imageUrl === '/syed-maaz-alam.jpg' ? (
+                  <picture>
+                    <source srcSet="/syed-maaz-alam.avif" type="image/avif" />
+                    <source srcSet="/syed-maaz-alam.webp" type="image/webp" />
+                    <img
+                      src="/syed-maaz-alam.jpg"
+                      alt="Syed Maaz Alam - Full-Stack Web Developer in Lahore, Pakistan"
+                      width={400}
+                      height={450}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                    />
+                  </picture>
+                ) : (
+                  <img
+                    src={aboutData.imageUrl}
+                    alt="Syed Maaz Alam - Full-Stack Web Developer in Lahore, Pakistan"
+                    width={400}
+                    height={450}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                  />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3B] via-[#0B1F3B]/30 to-transparent opacity-95" />
 
                 {/* Top Badge Overlay */}
@@ -208,18 +228,18 @@ export function About() {
                     <span>Lead Architect</span>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-[#2563EB] text-white text-xs font-mono font-bold shadow-md">
-                    Enterprise POS
+                    UET Lahore · CS
                   </span>
                 </div>
 
                 {/* Bottom Profile Details Overlay */}
                 <div className="absolute bottom-5 left-5 right-5 text-white flex items-end justify-between">
                   <div>
-                    <h4 className="text-2xl sm:text-3xl font-extrabold tracking-tight drop-shadow-md">
+                    <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight drop-shadow-md">
                       Syed Maaz Alam
-                    </h4>
-                    <p className="text-xs sm:text-sm text-[#93C5FD] font-mono mt-1 drop-shadow">
-                      Full-Stack &amp; Offline Systems Engineer
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#DBEAFE] font-mono mt-1 drop-shadow">
+                      Web Developer · Lahore, Pakistan
                     </p>
                   </div>
                   <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 text-xs font-semibold">
@@ -232,7 +252,7 @@ export function About() {
 
             <div className="p-6 rounded-3xl bg-gradient-to-br from-[#0B1F3B] to-[#1E3A8A] text-white shadow-xl relative overflow-hidden">
               <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-[#60A5FA]/20 rounded-full blur-xl" />
-              <div className="text-xs uppercase font-mono tracking-widest text-[#60A5FA] mb-2 font-semibold">
+              <div className="text-xs uppercase font-mono tracking-widest text-[#93C5FD] mb-2 font-semibold">
                 Engineering Mantra
               </div>
               <p className="text-lg font-medium leading-snug">
@@ -244,12 +264,12 @@ export function About() {
             </div>
 
             <div className="p-6 rounded-3xl glass-card border border-[#DBEAFE] dark:border-[#60A5FA]/20 flex items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-[#DBEAFE] dark:bg-[#2563EB]/25 flex items-center justify-center text-[#2563EB] dark:text-[#60A5FA] shrink-0">
+              <div className="w-12 h-12 rounded-2xl bg-[#DBEAFE] dark:bg-[#2563EB]/25 flex items-center justify-center text-[#1D4ED8] dark:text-[#60A5FA] shrink-0">
                 <Code className="w-6 h-6" />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-[#0B1F3B] dark:text-[#F0F7FF]">Cross-Platform Mastery</h4>
-                <p className="text-xs text-[#0B1F3B]/70 dark:text-[#F0F7FF]/70 mt-0.5">
+                <h3 className="text-sm font-bold text-[#0B1F3B] dark:text-[#F0F7FF]">Cross-Platform Mastery</h3>
+                <p className="text-xs text-[#0B1F3B]/75 dark:text-[#F0F7FF]/75 mt-0.5">
                   Seamlessly transitioning between responsive web applications, standalone Android APKs, and desktop utilities.
                 </p>
               </div>

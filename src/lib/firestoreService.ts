@@ -204,8 +204,10 @@ export async function autoSeedFirestoreIfEmpty() {
   }
 }
 
-// Run auto-seed check on module load
-autoSeedFirestoreIfEmpty();
+// Only run auto-seed check inside the Admin Portal so public pages stay ultra-fast
+if (typeof window !== 'undefined' && window.location.pathname.startsWith('/admin')) {
+  autoSeedFirestoreIfEmpty();
+}
 
 // ============================================================================
 // REALTIME SUBSCRIPTIONS & CRUD (Dual-Tier Resilient Storage)

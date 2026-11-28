@@ -121,7 +121,7 @@ export function Skills() {
                     <span className="text-sm font-bold text-[#0B1F3B] dark:text-[#F0F7FF] block leading-tight">
                       {skill.name}
                     </span>
-                    <span className="text-[10px] font-mono font-medium text-[#60A5FA]">
+                    <span className="text-[10px] font-mono font-medium text-[#1D4ED8] dark:text-[#60A5FA]">
                       {skill.level}
                     </span>
                   </div>

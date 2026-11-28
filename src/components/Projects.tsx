@@ -200,9 +200,9 @@ function TiltProjectCard({ project, index }: { project: Project; index: number }
             </div>
 
             <div className="my-auto text-center px-2">
-              <h4 className="text-white font-extrabold text-base sm:text-lg tracking-tight drop-shadow-sm line-clamp-1">
+              <p className="text-white font-extrabold text-base sm:text-lg tracking-tight drop-shadow-sm line-clamp-1">
                 {project.title}
-              </h4>
+              </p>
               <p className="text-white/80 text-[11px] font-mono mt-0.5">Syed Maaz Alam Engineering</p>
             </div>
 

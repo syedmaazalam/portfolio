@@ -10,7 +10,6 @@ import {
   MapPin,
   Clock,
 } from 'lucide-react'
-import confetti from 'canvas-confetti'
 import { MagneticButton } from './MagneticButton'
 import { submitContactMessage } from '../lib/firestoreService'
 
@@ -59,7 +58,8 @@ export function Contact() {
       setLoading(false)
       setSubmitted(true)
 
-      // Fire celebratory confetti
+      // Fire celebratory confetti (lazy-loaded on submit)
+      const { default: confetti } = await import('canvas-confetti')
       confetti({
         particleCount: 80,
         spread: 60,

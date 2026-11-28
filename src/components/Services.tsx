@@ -237,7 +237,7 @@ export function Services() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-lg font-bold">Have a custom project requirement?</h4>
+              <h3 className="text-lg font-bold">Have a custom project requirement?</h3>
               <p className="text-xs sm:text-sm text-white/80 mt-0.5">
                 I also assist with code audits, migrations, and technical team mentoring.
               </p>
