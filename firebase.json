@@ -11,11 +11,20 @@
     ],
     "headers": [
       {
-        "source": "**/*.@(html|json|xml|txt|webmanifest)",
+        "source": "**/*.@(html|json|webmanifest)",
         "headers": [
           {
             "key": "Cache-Control",
             "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(xml|txt)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=300"
           }
         ]
       },
