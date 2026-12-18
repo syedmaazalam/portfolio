@@ -28,7 +28,7 @@ const SERVICE_OFFERINGS = [
     priceRange: 'PKR 120,000 – 250,000',
     turnaround: '3–4 Weeks',
     description:
-      'Custom high-speed property portals built for agencies in DHA, Bahria Town, and across Pakistan. Engineered to convert mobile Google traffic into direct WhatsApp inquiries.',
+      'Custom DHA Lahore & Bahria Town property portals built by a real estate website developer. Engineered to convert mobile Google traffic into direct WhatsApp inquiries.',
     deliverables: [
       'Marla, Kanal & Sq. Ft. unit filtering & search',
       'One-tap WhatsApp inquiry buttons per listing',
@@ -39,11 +39,11 @@ const SERVICE_OFFERINGS = [
   },
   {
     icon: HardDrive,
-    title: 'Offline-First POS & ERP Systems',
+    title: 'POS Software in Pakistan & Brick Kiln ERP',
     priceRange: 'PKR 150,000 – 350,000',
     turnaround: '4–6 Weeks',
     description:
-      'Zero-downtime retail, pharmacy, and depot Point of Sale software. Continues billing, barcode scanning, and thermal receipt printing even during internet outages.',
+      'Zero-downtime pharmacy POS software in Lahore, retail billing, and brick kiln ERP (bhatta software). Reliable offline billing software with barcode scanning and thermal receipt printing.',
     deliverables: [
       'IndexedDB / SQLite local-first storage with cloud sync',
       '58mm & 80mm ESC/POS thermal receipt printing',
@@ -54,11 +54,11 @@ const SERVICE_OFFERINGS = [
   },
   {
     icon: Smartphone,
-    title: 'Android Mobile Applications (APK)',
+    title: 'Android App Development (Flutter & Capacitor)',
     priceRange: 'PKR 90,000 – 220,000',
     turnaround: '3–5 Weeks',
     description:
-      'Smooth 60fps cross-platform mobile apps using Capacitor and Flutter with hardware camera/barcode APIs, offline persistence, and Play Store readiness.',
+      'Built by an Android app developer in Lahore using Flutter & Capacitor mobile app development—delivering 60fps performance, hardware camera/barcode APIs, and offline persistence.',
     deliverables: [
       'Signed release APK & Play Store bundle',
       'Offline state hydration & real-time Firestore sync',
@@ -69,11 +69,11 @@ const SERVICE_OFFERINGS = [
   },
   {
     icon: Globe,
-    title: 'Custom Full-Stack Web Platforms & SEO',
+    title: 'Custom Business Websites, React/Next.js & SEO',
     priceRange: 'PKR 45,000 – 180,000',
     turnaround: '1–3 Weeks',
     description:
-      'Tailored business websites, SaaS dashboards, and portfolio platforms engineered with React, Next.js, and Tailwind CSS for 90+ Lighthouse Core Web Vitals.',
+      'Custom business websites in Lahore and SaaS platforms engineered by a React, Next.js, TypeScript, Firebase, and technical SEO developer for 90+ Lighthouse Core Web Vitals.',
     deliverables: [
       'Static pre-rendered HTML for instant Google indexing',
       'JSON-LD structured data, sitemap & Search Console setup',
@@ -81,6 +81,25 @@ const SERVICE_OFFERINGS = [
       'Firebase / Vercel deployment with SSL HTTPS',
     ],
     tech: ['React 19', 'Next.js', 'Tailwind CSS', 'Node.js'],
+  },
+];
+
+const RELATED_GUIDES = [
+  {
+    title: 'React, Next.js & Firebase Development in Lahore',
+    path: '/blog/react-nextjs-firebase-developer-lahore',
+  },
+  {
+    title: 'Pharmacy & Retail POS Software in Pakistan',
+    path: '/blog/pharmacy-retail-pos-software-pakistan',
+  },
+  {
+    title: 'Android, Flutter & Capacitor App Development in Lahore',
+    path: '/blog/android-flutter-capacitor-app-developer-lahore',
+  },
+  {
+    title: 'Hire a Remote Full-Stack Developer from Pakistan',
+    path: '/blog/hire-remote-full-stack-developer-pakistan',
   },
 ];
 
@@ -116,7 +135,7 @@ export default function ServicesPage() {
             Web Development Services by Syed Maaz Alam — Lahore, Pakistan
           </h1>
           <p className="text-base sm:text-lg text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 leading-relaxed">
-            Transparent engineering services for real estate agencies, retail chains, startups, and enterprises in Lahore, across Pakistan, and remotely worldwide.
+            Transparent engineering services by a React, Next.js, TypeScript &amp; Firebase developer in Lahore—serving real estate agencies, retail pharmacies, brick kilns, startups, and international teams hiring remote full-stack developers in Pakistan.
           </p>
         </header>
 
@@ -214,6 +233,25 @@ export default function ServicesPage() {
                 </div>
               );
             })}
+          </div>
+        </section>
+
+        {/* Related Engineering Guides */}
+        <section aria-labelledby="guides-heading" className="max-w-4xl mx-auto mb-16">
+          <h2 id="guides-heading" className="text-xl sm:text-2xl font-bold text-[#0B1F3B] dark:text-[#F0F7FF] mb-5 text-center">
+            Related Engineering Guides
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {RELATED_GUIDES.map((guide) => (
+              <Link
+                key={guide.path}
+                to={guide.path}
+                className="rounded-2xl glass-card border border-[#DBEAFE] dark:border-[#60A5FA]/20 px-5 py-4 flex items-center justify-between gap-3 text-sm font-semibold text-[#0B1F3B] dark:text-[#F0F7FF] hover:border-[#60A5FA] hover:text-[#1D4ED8] dark:hover:text-[#60A5FA] transition-colors"
+              >
+                <span>{guide.title}</span>
+                <ArrowRight className="w-4 h-4 shrink-0 text-[#1D4ED8] dark:text-[#60A5FA]" />
+              </Link>
+            ))}
           </div>
         </section>
 

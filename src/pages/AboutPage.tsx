@@ -41,7 +41,7 @@ export default function AboutPage() {
               About Syed Maaz Alam — Web Developer in Lahore, Pakistan
             </h1>
             <p className="text-base sm:text-lg text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 leading-relaxed">
-              Full-stack web developer, Computer Science student at UET Lahore, and specialist in real estate websites, offline-first POS software, and React/Firebase applications.
+              React, Next.js &amp; TypeScript developer at UET Lahore specializing in real estate websites, offline POS software, Android apps, and Firebase platforms.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
@@ -82,34 +82,50 @@ export default function AboutPage() {
           <section className="rounded-3xl glass-card border border-[#DBEAFE] dark:border-[#60A5FA]/20 p-8">
             <h2 className="text-2xl font-bold text-[#0B1F3B] dark:text-[#F0F7FF] mb-3">Who I Am</h2>
             <p className="mb-3">
-              I am <strong>Syed Maaz Alam</strong> (also known professionally as <strong>Maaz Alam</strong>), a full-stack web developer and software engineer based in <strong>Lahore, Punjab, Pakistan</strong>. Over the past five years, I have focused on engineering fast, reliable software for businesses across Pakistan and remote international clients—combining modern frontend craftsmanship with resilient backend and offline-first data architecture.
+              I am <strong>Syed Maaz Alam</strong> (also known professionally as <strong>Maaz Alam</strong>), a <strong>React, TypeScript, and Firebase developer in Lahore, Pakistan</strong>. Over the past five years, I have engineered fast, reliable software for businesses across Pakistan and international companies looking to{' '}
+              <Link to="/blog/hire-remote-full-stack-developer-pakistan" className="text-[#1D4ED8] dark:text-[#60A5FA] underline underline-offset-4">
+                hire a remote full-stack developer from Pakistan
+              </Link>
+              .
             </p>
             <p>
-              Whether a client needs a high-ranking <strong>real estate website in Lahore</strong>, an enterprise supermarket Point of Sale terminal that keeps running without Wi-Fi, or a custom full-stack React dashboard, I take projects from initial architecture and UI design through production deployment and Google search optimization.
+              Whether you need a custom business website in Lahore, a <strong>real estate website developer</strong> for DHA Lahore &amp; Bahria Town property portals, or offline billing software that keeps running without Wi-Fi, I take projects from architecture and UI design through deployment and technical SEO.
             </p>
           </section>
 
           <section className="rounded-3xl glass-card border border-[#DBEAFE] dark:border-[#60A5FA]/20 p-8">
             <h2 className="text-2xl font-bold text-[#0B1F3B] dark:text-[#F0F7FF] mb-3">What I Build</h2>
             <p className="mb-4">
-              As a <strong>freelance web developer in Pakistan</strong>, my production work spans four core areas tailored for real commercial impact:
+              As a <strong>Next.js and TypeScript developer in Pakistan</strong>, my production work spans four core areas tailored for commercial impact:
             </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] dark:text-[#60A5FA] shrink-0 mt-1" />
-                <span><strong>Real Estate Websites &amp; Portals:</strong> Custom property search for DHA Lahore, Bahria Town &amp; agencies with Marla/Kanal converters, WhatsApp leads, and local SEO.</span>
+                <span><strong>DHA Lahore &amp; Bahria Town Property Portals:</strong> Custom real estate websites with Marla/Kanal converters, WhatsApp leads, and local SEO.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] dark:text-[#60A5FA] shrink-0 mt-1" />
-                <span><strong>Offline-First POS &amp; ERP Systems:</strong> SmartPOS, SmartPharmacy, and BrickPOS serving 15+ retail stores and depots with thermal printing &amp; SQLite sync.</span>
+                <span><strong>POS Software in Pakistan &amp; Brick Kiln ERP:</strong> SmartPOS,{' '}
+                  <Link to="/blog/pharmacy-retail-pos-software-pakistan" className="text-[#1D4ED8] dark:text-[#60A5FA] underline underline-offset-4">
+                    pharmacy POS software in Lahore
+                  </Link>
+                  , and BrickPOS bhatta software with thermal printing &amp; SQLite sync.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] dark:text-[#60A5FA] shrink-0 mt-1" />
-                <span><strong>Android Mobile APKs:</strong> Cross-platform Capacitor and Flutter apps like SmartCricket Scorer built for smooth 60fps performance on budget phones.</span>
+                <span><strong>Android App Development (Lahore):</strong>{' '}
+                  <Link to="/blog/android-flutter-capacitor-app-developer-lahore" className="text-[#1D4ED8] dark:text-[#60A5FA] underline underline-offset-4">
+                    Flutter &amp; Capacitor mobile app development
+                  </Link>{' '}
+                  for smooth 60fps performance on budget Android devices.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-[#1D4ED8] dark:text-[#60A5FA] shrink-0 mt-1" />
-                <span><strong>Full-Stack Web Platforms:</strong> Scalable React 19, TypeScript, Next.js, and Firebase Firestore applications with custom admin portals.</span>
+                <span><strong>Custom Business Websites &amp; Web Platforms:</strong>{' '}
+                  <Link to="/blog/react-nextjs-firebase-developer-lahore" className="text-[#1D4ED8] dark:text-[#60A5FA] underline underline-offset-4">
+                    React, Next.js, TypeScript &amp; Firebase apps
+                  </Link>{' '}
+                  engineered by a technical SEO developer.</span>
               </li>
             </ul>
           </section>
@@ -120,7 +136,7 @@ export default function AboutPage() {
               <h2 className="text-2xl font-bold text-[#0B1F3B] dark:text-[#F0F7FF]">My Skills &amp; Tech Stack</h2>
             </div>
             <p className="mb-4">
-              Every website and application I ship is engineered on battle-tested technologies chosen for long-term maintainability and Core Web Vitals performance: React 19, TypeScript, Next.js, Vite, Tailwind CSS, Node.js, Firebase (Auth, Firestore, Hosting), IndexedDB, SQLite, Capacitor Android, Flutter, and technical SEO (static pre-rendering &amp; JSON-LD structured data).
+              Every custom business website and application I ship is built on battle-tested technologies chosen for maintainability and Core Web Vitals: React 19, TypeScript, Next.js, Vite, Tailwind CSS, Node.js, Firebase (Auth, Firestore, Hosting), IndexedDB, SQLite, Capacitor Android, Flutter, and technical SEO workflows (static pre-rendering &amp; JSON-LD structured data).
             </p>
           </section>
 

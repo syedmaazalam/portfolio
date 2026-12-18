@@ -129,7 +129,7 @@ export function About() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="mt-4 text-base sm:text-lg text-[#0B1F3B]/70 dark:text-[#F0F7FF]/70"
           >
-            Software engineer with deep experience building mission-critical POS software, Android mobile applications, and high-performance web systems.
+            React, Next.js &amp; TypeScript developer in Lahore building offline POS software, Android mobile apps, and technical SEO web systems.
           </motion.p>
         </div>
 
@@ -148,19 +148,19 @@ export function About() {
               Hello! I&apos;m Syed Maaz Alam (Maaz Alam).
             </h3>
             <p className="text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 text-sm sm:text-base leading-relaxed mb-4">
-              I am a <strong>full-stack web developer based in Lahore, Pakistan</strong> and a Computer Science student at the <strong>University of Engineering and Technology (UET) Lahore</strong>. I specialize in building fast, SEO-ready websites, custom <strong>real estate websites in Pakistan</strong>, and offline-first Point of Sale (POS) software.
+              I am a <strong>React, TypeScript &amp; Firebase developer in Lahore, Pakistan</strong> and a Computer Science student at the <strong>University of Engineering and Technology (UET) Lahore</strong>. I build custom business websites in Lahore, high-ranking <strong>real estate websites</strong> for DHA Lahore &amp; Bahria Town property portals, and offline billing software.
             </p>
             <p className="text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 text-sm sm:text-base leading-relaxed mb-6">
-              Beyond web platforms in React 19, TypeScript, Next.js, and Firebase, I engineer Android mobile applications with Capacitor &amp; Flutter (such as SmartCricket Live and SmartPOS) and industrial ERPs like BrickPOS. Every project is built for sub-second speed, high Google Core Web Vitals, and zero downtime.
+              Working as a <strong>Next.js and technical SEO developer</strong> for local and remote teams, I also engineer pharmacy POS software in Lahore, brick kiln ERP (bhatta software) like BrickPOS, and Flutter &amp; Capacitor mobile apps—built for sub-second speed and Core Web Vitals.
             </p>
 
             {/* Core Values checklist */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
               {[
-                'Offline-first architecture (IndexedDB / SQLite)',
-                'Capacitor & Android APK compilation',
+                'Offline billing software (IndexedDB / SQLite)',
+                'Flutter & Capacitor Android app development',
                 'Thermal printing & barcode scanner integration',
-                'Clean architecture & sub-second render speeds',
+                'Technical SEO & sub-second React/Next.js speed',
               ].map((item, idx) => (
                 <div key={idx} className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-[#0B1F3B]/85 dark:text-[#F0F7FF]/85">
                   <CheckCircle2 className="w-4 h-4 text-[#2563EB] dark:text-[#60A5FA] shrink-0" />

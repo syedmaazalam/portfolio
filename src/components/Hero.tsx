@@ -40,7 +40,7 @@ export function Hero() {
             <span className="relative inline-flex rounded-full h-2 w-2 bg-[#2563EB]"></span>
           </span>
           <span className="text-xs font-semibold text-[#0B1F3B] dark:text-[#F0F7FF] tracking-tight">
-            Lahore, Pakistan · Available for Freelance &amp; Full-Stack Projects
+            Lahore, Pakistan · Remote &amp; Full-Stack Engineering
           </span>
           <Sparkles className="w-3.5 h-3.5 text-[#1D4ED8] dark:text-[#60A5FA]" />
         </div>
@@ -56,10 +56,10 @@ export function Hero() {
         </h1>
 
         <p className="mt-6 text-base sm:text-xl text-[#0B1F3B]/80 dark:text-[#F0F7FF]/80 max-w-2xl leading-relaxed font-normal">
-          Full-Stack Developer &amp; Computer Science student at{' '}
-          <strong className="font-semibold text-[#0B1F3B] dark:text-white">UET Lahore</strong>. Building high-converting{' '}
+          React, Next.js &amp; TypeScript Developer at{' '}
+          <strong className="font-semibold text-[#0B1F3B] dark:text-white">UET Lahore</strong>. Building{' '}
           <strong className="font-semibold text-[#0B1F3B] dark:text-white">real estate websites</strong>,{' '}
-          offline-first POS systems, and modern React &amp; Firebase web applications.
+          offline POS software, Android apps, and Firebase platforms.
         </p>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">

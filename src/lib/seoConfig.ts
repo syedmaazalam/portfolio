@@ -7,9 +7,9 @@ export const IDENTITY = {
   jobTitle: 'Full-Stack Web Developer',
   roleHeadline: 'Web Developer in Lahore, Pakistan',
   email: 'imaazaalam@gmail.com',
-  whatsappNumber: '+923000000000', // Update with actual WhatsApp number in Contact / Off-site checklist
-  whatsappDisplay: 'WhatsApp Direct Chat',
-  whatsappUrl: 'https://wa.me/923000000000?text=Hi%20Syed%20Maaz%20Alam%2C%20I%27d%20like%20to%20discuss%20a%20web%20development%20project.',
+  whatsappNumber: '+923158340889',
+  whatsappDisplay: '+92 315 8340889',
+  whatsappUrl: 'https://wa.me/923158340889?text=Hi%20Syed%20Maaz%20Alam%2C%20I%27d%20like%20to%20discuss%20a%20web%20development%20project.',
   location: {
     city: 'Lahore',
     region: 'Punjab',
@@ -36,11 +36,24 @@ export const IDENTITY = {
   keywords: [
     'Syed Maaz Alam',
     'Maaz Alam web developer',
+    'software engineer UET Lahore',
     'web developer in Lahore',
     'freelance web developer Pakistan',
-    'real estate website developer',
     'full-stack developer Lahore',
-    'UET Lahore computer science',
+    'React developer Lahore',
+    'Next.js developer Pakistan',
+    'TypeScript developer Pakistan',
+    'Firebase developer Lahore',
+    'technical SEO developer Pakistan',
+    'real estate website developer',
+    'real estate website developer Lahore',
+    'POS software in Pakistan',
+    'pharmacy POS software Lahore',
+    'offline billing software Pakistan',
+    'brick kiln software Pakistan',
+    'Android app developer Lahore',
+    'Flutter developer Lahore',
+    'hire remote full-stack developer Pakistan',
   ],
 } as const;
 
@@ -54,44 +67,44 @@ export interface PageMetaConfig {
 
 export const PAGE_META: Record<string, PageMetaConfig> = {
   home: {
-    title: 'Syed Maaz Alam | Web Developer in Lahore',
+    title: 'Syed Maaz Alam | Full-Stack Web Developer in Lahore',
     description:
-      'Syed Maaz Alam is a full-stack web developer in Lahore, Pakistan. Building real estate websites, offline POS systems, and mobile apps. Hire Maaz Alam.',
+      'Syed Maaz Alam is a React, Next.js & Firebase web developer in Lahore, Pakistan building real estate portals, offline POS systems, and Android apps.',
     path: '/',
     ogType: 'website',
   },
   about: {
-    title: 'About Syed Maaz Alam | CS Student UET Lahore',
+    title: 'About Syed Maaz Alam | Software Engineer, UET Lahore',
     description:
-      'Learn about Syed Maaz Alam — Computer Science student at UET Lahore and freelance web developer in Pakistan specializing in React, Firebase, and mobile apps.',
+      'Meet Syed Maaz Alam, a Computer Science student at UET Lahore and full-stack TypeScript, React, and Flutter developer building reliable software in Pakistan.',
     path: '/about',
     ogType: 'profile',
   },
   services: {
-    title: 'Web Development Services — Syed Maaz Alam',
+    title: 'Web, POS & App Development Services | Syed Maaz Alam',
     description:
-      'Syed Maaz Alam offers freelance web development in Lahore: real estate websites, POS systems, Android apps, and full-stack platforms. Get a free quote.',
+      'Hire Syed Maaz Alam in Lahore for custom React & Next.js websites, real estate portals, pharmacy POS software, industrial ERP, and Flutter or Android apps.',
     path: '/services',
     ogType: 'website',
   },
   projects: {
-    title: 'Projects by Syed Maaz Alam | Portfolio',
+    title: 'Projects & Case Studies | Syed Maaz Alam Portfolio',
     description:
-      'Browse production projects by Syed Maaz Alam: SmartPOS, SmartCricket, real estate platforms, and mobile APKs built in React, TypeScript & Firebase.',
+      'Explore production projects by Syed Maaz Alam: offline POS and brick kiln ERP, real estate property portals, SmartCricket, and Capacitor Android apps.',
     path: '/projects',
     ogType: 'website',
   },
   blog: {
-    title: 'Blog | Syed Maaz Alam — Web Developer',
+    title: 'Engineering Blog | Syed Maaz Alam — Lahore Developer',
     description:
-      'Web development articles by Syed Maaz Alam: real estate websites, POS systems, React, Tailwind, and freelance development in Lahore, Pakistan.',
+      'Technical guides by Syed Maaz Alam on React, Next.js, Firebase, pharmacy POS software, real estate portals, Flutter apps, and remote hiring in Pakistan.',
     path: '/blog',
     ogType: 'website',
   },
   contact: {
-    title: 'Contact Syed Maaz Alam | Hire a Web Developer',
+    title: 'Contact Syed Maaz Alam | Hire Full-Stack Developer',
     description:
-      'Hire Syed Maaz Alam — web developer in Lahore, Pakistan. Contact via email, WhatsApp, or the form. Available for freelance and full-time projects.',
+      'Hire Syed Maaz Alam — freelance & remote full-stack developer in Lahore, Pakistan. Discuss React, Next.js, POS, or mobile app projects via WhatsApp.',
     path: '/contact',
     ogType: 'website',
   },

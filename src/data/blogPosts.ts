@@ -225,4 +225,200 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'react-nextjs-firebase-developer-lahore',
+    title: 'React, Next.js & Firebase Development in Lahore: Architecture for Speed and SEO',
+    metaTitle: 'React, Next.js & Firebase Developer Lahore | Maaz Alam',
+    description:
+      'How Syed Maaz Alam builds fast web apps in Lahore with React 19, Next.js, Vite, TypeScript, Firebase, and technical SEO for Pakistani businesses.',
+    targetKeyword: 'React developer Lahore',
+    publishedAt: '2026-12-19',
+    readingTime: '6 min read',
+    category: 'Web Engineering',
+    excerpt:
+      'How a modern React 19, TypeScript, Next.js/Vite, Tailwind CSS, and Firebase architecture delivers sub-2-second loads and clean Google indexing for Lahore businesses.',
+    keywords: [
+      'React developer Lahore',
+      'Next.js developer Pakistan',
+      'TypeScript developer Pakistan',
+      'Firebase developer Lahore',
+      'technical SEO developer Pakistan',
+      'Syed Maaz Alam',
+    ],
+    sections: [
+      {
+        heading: 'Why Type-Safe React & Next.js Outperform Legacy Web Stacks',
+        paragraphs: [
+          'Businesses searching for a React developer in Lahore or a Next.js developer in Pakistan usually hit the same wall with template-driven sites: slow client bundles, fragile plugin updates, and poor mobile responsiveness on 4G networks.',
+          'Using React 19 with strict TypeScript, Tailwind CSS, and Vite or Next.js eliminates runtime surprises while keeping bundle payloads lean for mobile users across Pakistan.',
+        ],
+        bullets: [
+          'Strict TypeScript interfaces across UI components, forms, and Firestore documents',
+          'Code-split routes and optimized WebP/AVIF media to protect Core Web Vitals',
+          'Accessible semantic HTML5 landmarks and responsive Tailwind CSS layouts',
+        ],
+      },
+      {
+        heading: 'Shipping Faster with Firebase Firestore, Auth & Hosting',
+        paragraphs: [
+          'As a Firebase developer in Lahore, I pair React and Next.js frontends with Cloud Firestore, Firebase Authentication, and global CDN hosting. Real-time snapshot listeners power live scoreboards in SmartCricket and instant inventory sync across property portals without heavy backend boilerplate.',
+          'Strict security rules, minimal document reads, and structured indexing keep operational costs predictable from day one.',
+        ],
+      },
+      {
+        heading: 'Technical SEO Built Into Every Route',
+        paragraphs: [
+          'As a technical SEO developer in Pakistan, I treat crawlability as part of the engineering spec—not an afterthought. Static pre-rendering, unique per-route meta titles and descriptions, canonical URLs, XML sitemaps, and JSON-LD structured data ensure Googlebot indexes every landing page and case study cleanly.',
+        ],
+        bullets: [
+          'Pre-rendered HTML snapshots so crawlers never see an empty root shell',
+          'Schema.org JSON-LD markup tailored to local businesses, software apps, and listings',
+          'Zero-CLS layout discipline for 95+ mobile Lighthouse scores',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'pharmacy-retail-pos-software-pakistan',
+    title: 'POS Software in Pakistan: Engineering Offline Billing for Pharmacies, Retail & Brick Kilns',
+    metaTitle: 'POS Software in Pakistan: Pharmacy & BrickPOS | Maaz Alam',
+    description:
+      'Explore offline POS software in Pakistan built by Syed Maaz Alam: SmartPharmacy dispensary billing, SmartPOS retail checkout, and BrickPOS bhatta ERP.',
+    targetKeyword: 'POS software in Pakistan',
+    publishedAt: '2026-12-19',
+    readingTime: '7 min read',
+    category: 'POS & ERP Systems',
+    excerpt:
+      'Why retail counters, pharmacies, and brick kilns across Pakistan need offline-first billing software with IndexedDB/SQLite storage, thermal receipts, and Android APKs.',
+    keywords: [
+      'POS software in Pakistan',
+      'pharmacy POS software Lahore',
+      'offline billing software Pakistan',
+      'brick kiln software Pakistan',
+      'bhatta management ERP',
+      'Syed Maaz Alam',
+    ],
+    sections: [
+      {
+        heading: 'Why Offline Billing Software in Pakistan Must Work Without Internet',
+        paragraphs: [
+          'Supermarkets, medical stores, and industrial depots rarely enjoy uninterrupted fiber connectivity. When a cloud-only terminal freezes mid-checkout, queues build up and staff fall back to paper registers.',
+          'Every POS system I engineer—from SmartPOS to SmartPharmacy and BrickPOS—writes invoices, stock updates, and customer credit ledgers locally to IndexedDB and SQLite first, then syncs to the cloud whenever Wi-Fi or mobile data is available.',
+        ],
+      },
+      {
+        heading: 'SmartPharmacy & SmartPOS: Built for High-Volume Counters in Lahore',
+        paragraphs: [
+          'Deploying pharmacy POS software in Lahore requires speed at the counter and accuracy in the stockroom. SmartPharmacy and SmartPOS are designed around keyboard-first navigation, instant hardware barcode scanning, and zero-lag ESC/POS thermal receipt printing.',
+        ],
+        bullets: [
+          'Sub-50ms SKU and medicine search with batch, expiry, and low-stock alerts',
+          'Direct 58mm and 80mm ESC/POS thermal receipt printing without dialog stalls',
+          'Customer udhar/credit ledgers, shift closing reports, and role-based access',
+        ],
+      },
+      {
+        heading: 'BrickPOS: Specialized Bhatta Management ERP for Punjab',
+        paragraphs: [
+          'Standard retail software breaks down in industrial yards. BrickPOS is purpose-built brick kiln software in Pakistan—an end-to-end bhatta management ERP handling coal and raw earth procurement, vehicle dispatch gate passes, per-trip driver wage calculations, and wholesale contractor khata statements from web or offline Android APKs.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'android-flutter-capacitor-app-developer-lahore',
+    title: 'Android, Flutter & Capacitor Mobile App Development in Lahore: Choosing the Right Stack',
+    metaTitle: 'Android, Flutter & Capacitor Developer Lahore | Maaz Alam',
+    description:
+      'How Android app developer Syed Maaz Alam builds offline-ready Flutter and Capacitor Android APKs in Lahore for SmartPOS, SmartCricket, and field ERPs.',
+    targetKeyword: 'Android app developer Lahore',
+    publishedAt: '2026-12-19',
+    readingTime: '6 min read',
+    category: 'Mobile Development',
+    excerpt:
+      'A practical engineering breakdown of when to ship with Capacitor over React/TypeScript versus Flutter for Android business apps, field scorers, and POS tablets.',
+    keywords: [
+      'Android app developer Lahore',
+      'Flutter developer Lahore',
+      'Capacitor mobile app developer Pakistan',
+      'Syed Maaz Alam',
+    ],
+    sections: [
+      {
+        heading: 'Shipping Fast Android APKs with Capacitor & React',
+        paragraphs: [
+          'As a Capacitor mobile app developer in Pakistan, I use Capacitor when a business needs both a browser-based web dashboard and a native Android APK sharing one TypeScript and React codebase.',
+          'SmartPOS, BrickPOS, and the SmartCricket scorer app all leverage Capacitor to package responsive React UIs into installable Android APKs with local SQLite/IndexedDB storage and hardware integrations.',
+        ],
+        bullets: [
+          'Single TypeScript + React codebase across Desktop Web, Tablet POS, and Android APK',
+          'Local persistence for offline field scoring, yard dispatches, and retail billing',
+          'Direct APK distribution alongside Firebase Hosting portals',
+        ],
+      },
+      {
+        heading: 'When Flutter Is the Better Mobile Choice',
+        paragraphs: [
+          'When working as a Flutter developer in Lahore on dedicated mobile-first products that benefit from compiled native widgets, custom multi-screen navigation, and consistent 60fps transitions across budget Android handsets, Flutter provides a clean, single-codebase mobile architecture.',
+        ],
+      },
+      {
+        heading: 'Designing Android Apps for Real Pakistani Network Conditions',
+        paragraphs: [
+          'Whether you need an Android app developer in Lahore for a tournament scoring app on dusty grounds or an inventory app for warehouse supervisors, I design for budget devices, intermittent 3G/4G coverage, and offline-first state recovery so critical business data is never lost.',
+        ],
+        bullets: [
+          'Optimistic local state updates with conflict-safe Firebase Firestore sync',
+          'Lightweight UI assets and constrained memory footprints for entry-level phones',
+          'Clear touch targets and high-contrast layouts usable outdoors or in busy shops',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'hire-remote-full-stack-developer-pakistan',
+    title: 'How to Hire a Remote Full-Stack Developer in Pakistan for Web, POS & Mobile Products',
+    metaTitle: 'Hire Remote Full-Stack Developer Pakistan | Syed Maaz Alam',
+    description:
+      'Looking to hire a remote full-stack developer in Pakistan? Work directly with Syed Maaz Alam (UET Lahore CS) for React, TypeScript, Firebase & POS apps.',
+    targetKeyword: 'hire remote full-stack developer Pakistan',
+    publishedAt: '2026-12-19',
+    readingTime: '6 min read',
+    category: 'Remote Hiring',
+    excerpt:
+      'What startups and local businesses gain by working directly with a full-stack engineer trained in Computer Science at UET Lahore—from clean TypeScript repos to live deployment.',
+    keywords: [
+      'hire remote full-stack developer Pakistan',
+      'hire React developer Pakistan',
+      'custom business website Lahore',
+      'software engineer UET Lahore',
+      'Syed Maaz Alam',
+    ],
+    sections: [
+      {
+        heading: 'Why Global & Local Teams Hire Remote Full-Stack Developers in Pakistan',
+        paragraphs: [
+          'Startups and growing businesses looking to hire a remote full-stack developer in Pakistan want more than low rates—they want an engineer who owns architecture from database schema to responsive UI without agency hand-offs.',
+          'Combining my Computer Science studies at UET Lahore with 15+ production deployments across retail, pharmacy, industrial ERP, sports tech, and real estate portals lets me ship complete systems quickly and cleanly.',
+        ],
+      },
+      {
+        heading: 'What I Deliver End-to-End',
+        paragraphs: [
+          'Whether you want to hire a React developer in Pakistan for an existing SaaS product or commission a custom business website in Lahore, every engagement follows clear engineering standards:',
+        ],
+        bullets: [
+          'Frontend & Mobile: React 19, TypeScript, Next.js, Vite, Tailwind CSS, Flutter, and Capacitor Android APKs',
+          'Data & Offline Sync: Firebase Firestore, Auth, Hosting, IndexedDB, and SQLite',
+          'Production Readiness: Static pre-rendering, technical SEO, ESC/POS hardware support, and full GitHub repository ownership',
+        ],
+      },
+      {
+        heading: 'Smooth Remote Collaboration & Transparent Milestones',
+        paragraphs: [
+          'As a software engineer from UET Lahore working directly with founders and business owners, I break projects into verifiable weekly milestones with staging previews on Firebase Hosting or Vercel, clear documentation, and direct communication from kickoff through launch.',
+        ],
+      },
+    ],
+  },
 ];

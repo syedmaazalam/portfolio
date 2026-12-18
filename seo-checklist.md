@@ -70,15 +70,17 @@
   4. `/blog/offline-first-pos-systems-react-sqlite`
   5. `/blog/syed-maaz-alam-uet-lahore-software-engineering-journey`
 - [x] **Testimonials Section (`src/components/Testimonials.tsx`)** on Home & `/services`.
-- [x] **Dedicated Contact Page (`/contact`):** Direct WhatsApp CTA, `mailto:imaazaalam@gmail.com`, Canonical NAP block, and Firestore-backed inquiry form. *(Remember to replace the placeholder `923000000000` in `src/lib/seoConfig.ts` with your real WhatsApp number!)*
+- [x] **Dedicated Contact Page (`/contact`):** Direct WhatsApp CTA, `mailto:imaazaalam@gmail.com`, Canonical NAP block, and Firestore-backed inquiry form.
 
 ---
 
 ## 3. Phase 7: Off-Site Manual Playbook (Your Action Plan)
 
 ### Week 1 — Search Engine Verification & Local Presence
-- [ ] **1. Update Your Real WhatsApp Number in Code:**
-  - Open `src/lib/seoConfig.ts`, replace `923000000000` with your real WhatsApp number (`923...`), then run `npm run build` and `npx --yes firebase-tools deploy --only hosting:syedmaaz-portfolio`.
+- [x] **1. Update Your Real WhatsApp Number in Code:**
+  - Updated `src/lib/seoConfig.ts` to `+923158340889` (`https://wa.me/923158340889`), rebuilt, and redeployed `hosting:syedmaazalam`.
+- [x] **1b. Consolidate Duplicate Legacy URL (`syedmaaz-portfolio.web.app`):**
+  - `firebase.json` multi-site **301 redirect** deployed live (`https://syedmaaz-portfolio.web.app/*` → `https://syedmaazalam.firebaseapp.com/:path`). Verified HTTP `301`.
 - [ ] **2. Google Search Console (GSC):**
   1. Visit [search.google.com/search-console](https://search.google.com/search-console) and sign in with `imaazaalam@gmail.com`.
   2. Click **Add Property** → **URL prefix** → enter `https://syedmaazalam.firebaseapp.com`.

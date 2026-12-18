@@ -300,3 +300,38 @@ The final `seo-checklist.md` file will document:
 - [ ] Monitor Core Web Vitals report in GSC → fix any issues flagged
 - [ ] Update portfolio with new projects and case studies
 - [ ] Ask satisfied clients for a Google Review on your Business Profile
+
+---
+
+## 🟢 Keyword Expansion & Canonical Consolidation (Option A: `syedmaazalam.firebaseapp.com`)
+
+> Primary URL locked to `https://syedmaazalam.firebaseapp.com`. Duplicate `https://syedmaaz-portfolio.web.app` will 301-redirect to consolidate ranking signals.
+
+- [x] **Chunk 35: Keyword Map, SEO Config & Structured Data**
+  - Files: `docs/keyword-research.md`, `src/lib/seoConfig.ts`, `src/lib/structuredData.ts`
+  - Expand keyword map with 5 real clusters (Stack/Engineering, POS/Pharmacy/Brick Kiln ERP, Mobile/Flutter/Capacitor, Real Estate Long-Tail, Commercial/Remote Hiring)
+  - Refine route titles (<60 chars) & meta descriptions (145–160 chars) and expand `IDENTITY.keywords`, `knowsAbout`, `alternateName`, and `serviceType`
+  - Verification: `tsc -b` & `npm run build` ✓
+
+- [x] **Chunk 36: On-Page Keyword Copy & Service FAQs**
+  - Files: `src/components/Hero.tsx`, `src/components/About.tsx`, `src/pages/AboutPage.tsx`, `src/pages/ServicesPage.tsx`, `src/data/portfolioContent.ts`
+  - Naturally weave stack, pharmacy/brick kiln POS, Android/Flutter/Capacitor, and remote-hiring terms into copy (no keyword stuffing)
+  - Add 4 targeted FAQs (`React/Next.js/Firebase`, `pharmacy POS software`, `Flutter/Android APK`, `remote international hiring`) feeding `FAQPage` schema
+  - Verification: `npm run lint` (0 errors) & `npm run build` ✓
+
+- [x] **Chunk 37: New Keyword-Targeted Blog Posts & Case Study Enrichment**
+  - Files: `src/data/blogPosts.ts`, `src/data/caseStudies.ts`
+  - Add 4 new blog articles covering unserved clusters (`react-nextjs-firebase-developer-lahore`, `pharmacy-retail-pos-software-pakistan`, `android-flutter-capacitor-app-developer-lahore`, `hire-remote-full-stack-developer-pakistan`)
+  - Enrich case study copy & keywords naturally without inventing claims or metrics
+  - Verification: `npm run build` generates 20 pre-rendered HTML routes & updates `public/sitemap.xml` (19 URLs) ✓
+
+- [x] **Chunk 38: 301 Redirect Config for Duplicate Firebase Site (`syedmaaz-portfolio` → `syedmaazalam`)**
+  - Files: `firebase.json`, `redirect-public/index.html` (minimal fallback), `seo-checklist.md`
+  - Configure multi-site Firebase Hosting so `syedmaaz-portfolio` serves 301 redirect (`type: 301`) to `https://syedmaazalam.firebaseapp.com` preserving paths
+  - Fix stale `syedmaaz-portfolio` deploy command in `seo-checklist.md`
+  - Verification: JSON validity check (`Valid JSON, sites: syedmaazalam, syedmaaz-portfolio`) ✓ (live deploy awaits confirmation)
+
+- [x] **Chunk 39: Final Review, Build Verification & Graph Update**
+  - Review combined diff for keyword stuffing, duplicate titles/descriptions, schema validity, broken links, and TypeScript/lint cleanliness (smoothed awkward phrasing in `caseStudies.ts` & `AboutPage.tsx`)
+  - Run `npm run lint` (0 errors, 15 pre-existing warnings), `npm run build` (20 routes pre-rendered), and SEO verification script (`19` unique titles/descriptions, valid JSON-LD, `9` `FAQPage` questions, `Issues: NONE`)
+  - Ran `graphify update .` (371 nodes, 817 edges, 15 communities) ✓

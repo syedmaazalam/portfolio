@@ -40,6 +40,26 @@ export const SERVICE_FAQS: ServiceFAQ[] = [
     answer:
       'Yes. Every project includes Firebase, Vercel, or VPS deployment setup, Google Search Console indexing, sitemap submission, and optional monthly maintenance for speed, security, and content updates.',
   },
+  {
+    question: 'What stack do you use for React, Next.js, TypeScript & Firebase web development in Lahore?',
+    answer:
+      'For custom business websites in Lahore and full-stack web apps across Pakistan, I primarily build with React 19, Next.js, TypeScript, Tailwind CSS, and Firebase (Auth, Firestore, Cloud Functions, Hosting). As a technical SEO developer, I include clean semantic HTML, JSON-LD structured data, metadata, and Core Web Vitals optimization.',
+  },
+  {
+    question: 'Do you develop pharmacy POS software and brick kiln (Bhatta) ERP systems in Pakistan?',
+    answer:
+      'Yes. I build tailored offline billing software for retail and healthcare—including pharmacy POS software in Lahore with batch/expiry tracking and 58mm/80mm thermal receipt printing—as well as BrickPOS brick kiln ERP (bhatta software) covering vehicle dispatch slips, driver ledgers, and customer khata.',
+  },
+  {
+    question: 'How do you handle Android app development in Lahore with Flutter and Capacitor?',
+    answer:
+      'Depending on project needs, I build Android applications using Flutter for native-compiled mobile interfaces or Capacitor when sharing a React and TypeScript codebase across web and Android APK. Both support local SQLite/IndexedDB offline storage, barcode/camera hardware access, and Play Store release bundles.',
+  },
+  {
+    question: 'Can international teams hire you as a remote full-stack developer from Pakistan?',
+    answer:
+      'Yes. International startups and agencies can hire me as a remote full-stack developer in Pakistan for dedicated feature sprints, greenfield React/Next.js/Firebase builds, or mobile apps. You get direct Git-based collaboration, clean TypeScript code ownership, and reliable async plus overlapping-hour communication.',
+  },
 ];
 
 export const CLIENT_TESTIMONIALS: Testimonial[] = [

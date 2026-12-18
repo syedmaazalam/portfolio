@@ -26,11 +26,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     client: 'DHA & Bahria Town Property Agencies',
     timeline: '4 Weeks',
     summary:
-      'High-speed real estate listing platform engineered for Pakistani property dealers with Marla/Kanal converters, interactive society filters, instant WhatsApp lead capture, and local SEO schema.',
+      'High-speed property dealer website in Pakistan engineered for DHA Lahore and Bahria Town real estate agencies with Marla/Kanal converters, interactive society filters, instant WhatsApp lead capture, and local SEO schema.',
     problem:
-      'Most real estate websites in Lahore suffer from heavy WordPress templates, 6-second mobile load times, broken property filters, and poor Google indexing—causing agencies to lose high-intent buyers to aggregators.',
+      'Most real estate websites in DHA Lahore and Bahria Town suffer from heavy WordPress templates, 6-second mobile load times, broken property filters, and poor Google indexing—causing agencies to lose high-intent buyers to aggregators.',
     solution:
-      'Syed Maaz Alam architected a custom React + TypeScript + Firebase platform with static pre-rendering, instant client-side filtering by society/phase/price/marla, lazy-loaded WebP property galleries, and one-tap WhatsApp inquiry routing.',
+      'Syed Maaz Alam architected a custom property dealer website for agencies in Pakistan using React, TypeScript, and Firebase with static pre-rendering, instant client-side filtering by society/phase/price/marla, lazy-loaded WebP property galleries, and one-tap WhatsApp inquiry routing.',
     architecture: [
       'Static HTML pre-rendered property category pages for instant Googlebot indexing',
       'Real-time Firestore inventory sync with agent admin portal',
@@ -56,11 +56,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     client: 'Supermarkets & Retail Chains (Lahore)',
     timeline: '6 Weeks',
     summary:
-      'Zero-latency offline-first touch POS engineered with React, IndexedDB, SQLite, and ESC/POS thermal receipt printing.',
+      'Zero-latency offline billing software in Pakistan—deployed across SmartPOS retail counters and pharmacy POS software in Lahore—engineered with React, IndexedDB, SQLite, and ESC/POS thermal receipt printing.',
     problem:
-      'Cloud-only retail POS software stalls completely whenever store Wi-Fi drops, leaving queues at checkout counters and risking lost invoices or duplicate stock deductions.',
+      'Cloud-only retail and pharmacy POS software in Lahore stalls completely whenever store Wi-Fi drops, leaving queues at checkout counters and risking lost invoices, missed expiry checks, or duplicate stock deductions.',
     solution:
-      'Built an offline-first architecture storing product catalogs, barcode indices, and customer credit ledgers locally in IndexedDB/SQLite with background delta sync and direct 58mm/80mm ESC/POS printing.',
+      'Built offline billing software for retailers and dispensaries in Pakistan—storing product catalogs, barcode indices, and customer credit ledgers locally in IndexedDB/SQLite with background delta sync and direct 58mm/80mm ESC/POS printing.',
     architecture: [
       'Sub-50ms hardware barcode scanner listener & instant SKU lookup',
       'Local-first IndexedDB + SQLite persistence layer with conflict-free sync',
@@ -86,11 +86,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     client: 'SmartCricket Tournaments',
     timeline: '5 Weeks',
     summary:
-      'Real-time cricket broadcasting web app paired with an offline-capable Capacitor Android scorer APK and instant match graphic exports.',
+      'Real-time cricket broadcasting web app paired with an offline-capable Capacitor mobile app (Android scorer APK) and instant match graphic exports.',
     problem:
-      'Local tournament organizers needed a reliable way to score matches offline on dusty grounds while broadcasting ball-by-ball updates and DLS targets to spectators online.',
+      'Local tournament organizers needed a reliable offline Android scorer app that works on dusty grounds while broadcasting ball-by-ball updates and DLS targets to spectators online.',
     solution:
-      'Developed a dual-app ecosystem: a Capacitor Android scorer app that saves every ball locally and syncs to Cloud Firestore, paired with a reactive React 19 live broadcast portal.',
+      'Developed in Lahore as a dual-app ecosystem: a Capacitor mobile app (Android scorer APK) that saves every ball locally and syncs to Cloud Firestore, paired with a reactive React 19 live broadcast portal.',
     architecture: [
       'Real-time Firestore snapshot listeners for sub-second live scorecards',
       'Offline ball-by-ball state machine with undo/redo & DLS calculator',
@@ -117,11 +117,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     client: 'Building Depots & Brick Kilns (Punjab)',
     timeline: '5 Weeks',
     summary:
-      'Industrial ERP for brick kilns (Bhatta) managing raw coal/earth procurement, vehicle dispatch slips, driver payouts, and customer khata.',
+      'Industrial brick kiln ERP and bhatta management software for Pakistan managing raw coal/earth procurement, vehicle dispatch slips, driver payouts, and customer khata.',
     problem:
-      'Industrial kiln depots tracked thousands of brick dispatches, driver advances, and credit accounts on fragile paper registers, causing billing disputes and missing inventory.',
+      'Without dedicated bhatta management software or offline billing software in Pakistan, industrial kiln depots tracked thousands of brick dispatches, driver advances, and credit accounts on fragile paper registers—causing billing disputes and missing inventory.',
     solution:
-      'Engineered a bilingual-friendly industrial ERP with instant thermal dispatch slips, automated driver wage calculations per trip, and supplier/customer ledger exports.',
+      'Engineered a bilingual-friendly brick kiln ERP and Capacitor mobile app with instant thermal dispatch slips, automated driver wage calculations per trip, and supplier/customer ledger exports.',
     architecture: [
       'Custom thermal dispatch & gate-pass slip generator',
       'Automated worker & driver payroll calculation engine',
